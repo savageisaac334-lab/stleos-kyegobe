@@ -1,12 +1,7 @@
+db.php
+*/db.php
+config/db.php
+.env
+*.log
 .DS_Store
 Thumbs.db
-*.log
-
-# Secrets and private data: never publish these
-includes/db.config.php
-data/users.json
-data/messages.json
-assets/uploads/up_*
-/*.png
-/*.zip
-/SLECKPICS/
