@@ -9,6 +9,7 @@ $pages = array(
     'gallery'  => array('Gallery', 'gallery.php'),
     'contact'  => array('Contact Us', 'contact.php'),
     'news'     => array('News &amp; Updates', 'news.php'),
+    'bulletins'=> array('Bulletins CRUD', '/stleos-kyegobe/admin/bulletins_crud.php'),
 );
 $current = isset($current) ? $current : '';
 $page_title = isset($page_title) ? $page_title : 'Home';
